@@ -46,11 +46,22 @@
 <body>
 <div class="layout">
 <aside class="sidebar">
-  <div class="identity" id="profile"><img class="portrait" src="assets/profile.jpg" alt="Vivek Nagaraj Todur"><p class="eyebrow">Vivek Nagaraj Todur</p><h1>Senior Bioinformatics &amp; Scientific Software Professional</h1><p class="location role-focus">Clinical Genomics | Computational Biology | Scientific Software | Product Ownership</p><p class="location">Bengaluru, India</p><a class="linkedin" href="mailto:ntvivek@gmail.com">ntvivek@gmail.com</a><br><span class="social-links"><a class="linkedin" href="https://www.linkedin.com/in/vivektodur/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | <a class="linkedin" href="https://github.com/VivekTodur" target="_blank" rel="noopener noreferrer">GitHub</a></span></div>
-  <nav aria-label="Page sections"><a href="#summary">Profile</a><a href="#skills">Technical skills</a><a href="#experience">Experience</a><a href="#education">Education &amp; publications</a></nav>
+  <div class="identity" id="profile">
+    <img class="portrait" src="assets/profile.jpg" alt="Vivek Nagaraj Todur">
+    <p class="eyebrow">Vivek Nagaraj Todur</p><h1>Senior Bioinformatics &amp; Scientific Software Professional</h1><p class="location role-focus">Clinical Genomics | Computational Biology | Scientific Software | Product Ownership</p>
+    <div class="profile-contacts">
+      <div class="social-links">
+        <a class="profile-contact" href="mailto:ntvivek@gmail.com" aria-label="Email"><img class="contact-icon" src="assets/email.png" alt=""></a>
+        <a class="profile-contact" href="https://www.linkedin.com/in/vivektodur/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img class="contact-icon" src="assets/linkedin.png" alt=""></a>
+        <a class="profile-contact" href="https://github.com/VivekTodur" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img class="contact-icon" src="assets/github.png" alt=""></a>
+        <a class="profile-contact" href="https://x.com/vivek_todur" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><img class="contact-icon" src="assets/twitter.png" alt=""></a>
+      </div>
+    </div>
+  </div>
   <div class="sidebar-note"><span>15+ years</span><p>Connecting genomics, software and scientific discovery.</p></div>
 </aside>
 <main>
+<nav class="top-nav" aria-label="Page sections"><a href="#summary">Profile</a><a href="#skills">Technical skills</a><a href="#experience">Experience</a><a href="#education">Education &amp; publications</a></nav>
 <section id="summary" class="intro"><div class="section-label"><span>01</span> Professional summary</div><div class="section-heading"><h2>Connecting genomics, software and scientific discovery</h2></div>
 <p class="lead">Bioinformatics and Scientific Software professional with 15+ years of experience spanning clinical genomics, computational biology, next-generation sequencing, scientific software development and product ownership.</p>
 <div class="competencies"><div class="competency-grid">
@@ -84,4 +95,14 @@
 <li>Kakumani, P. K., Shukla, R., <strong>Todur, V. N.</strong>, Malhotra, P., Mukherjee, S. K., &amp; Bhatnagar, R. K. (2015). De novo transcriptome assembly and analysis of Sf21 cells using illumina paired end sequencing. <i>Biology Direct</i>, <i>10</i>. <a href="https://doi.org/10.1186/s13062-015-0072-7">https://doi.org/10.1186/s13062-015-0072-7</a></li>
 </ol></section>
 <footer>Vivek Nagaraj Todur <span>Bioinformatics · Genomics · Scientific software</span></footer>
-</main></div></body></html>
+</main></div>
+<script>
+const topNav = document.querySelector('.top-nav');
+function updateTopNav() {
+  topNav.classList.toggle('is-scrolled', window.scrollY > 0 && topNav.getBoundingClientRect().top <= 0);
+}
+window.addEventListener('scroll', updateTopNav, {passive:true});
+window.addEventListener('resize', updateTopNav);
+updateTopNav();
+</script>
+</body></html>
