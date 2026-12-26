@@ -143,6 +143,7 @@ section{padding:36px 0}
 .job ul{margin:6px 0 0}
 .job li{margin-bottom:3px}
 .intro h2{margin:18px 0 16px}
+.intro .section-heading h2{margin:0}
 .intro>p{margin:10px 0}
 .competencies{margin-top:22px}
 .publications a{color:var(--blue);overflow-wrap:anywhere}
